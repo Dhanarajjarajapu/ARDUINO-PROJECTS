@@ -3,7 +3,7 @@ import serial
 import time
 
 # Replace 'COM3' with your Arduino Nano's COM port
-arduino = serial.Serial('COM5', 9600, timeout=1)
+arduino = serial.Serial('COM5', 9600, timeout=1) # my Arduino Nano's COM port is COM5
 time.sleep(2)  # Wait for Arduino Nano auto-reset on serial connection
 
 app = Flask(__name__)
